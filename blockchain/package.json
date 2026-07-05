@@ -1,0 +1,15 @@
+{
+  "name": "certificate-verification-blockchain",
+  "version": "1.0.0",
+  "description": "Hardhat project for the Certificate Verification smart contract",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.6"
+  }
+}
